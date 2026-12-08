@@ -19,7 +19,6 @@ package com.android.settings.deviceinfo.firmwareversion;
 import static com.google.common.truth.Truth.assertThat;
 
 import android.content.Context;
-import android.os.Build;
 
 import androidx.preference.Preference;
 import androidx.preference.PreferenceManager;
@@ -62,9 +61,9 @@ public class FirmwareVersionPreferenceControllerTest {
     }
 
     @Test
-    public void updatePreference_shouldSetSummaryToBuildNumber() {
+    public void updatePreference_shouldSetSummaryToAndroidVersion17() {
         mController.updateState(mPreference);
 
-        assertThat(mPreference.getSummary()).isEqualTo(Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY);
+        assertThat(mPreference.getSummary()).isEqualTo("17");
     }
 }

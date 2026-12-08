@@ -26,7 +26,6 @@ import static org.mockito.Mockito.when;
 
 import android.content.Context;
 import android.content.Intent;
-import android.os.Build;
 import android.os.UserManager;
 
 import androidx.preference.Preference;
@@ -65,8 +64,8 @@ public class FirmwareVersionDetailPreferenceControllerTest {
     }
 
     @Test
-    public void getSummary_shouldGetBuildVersion() {
-        assertThat(mController.getSummary()).isEqualTo(Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY);
+    public void getSummary_shouldShowAndroidVersion17() {
+        assertThat(mController.getSummary()).isEqualTo("17");
     }
 
     @Test
