@@ -429,7 +429,7 @@
     <bool name="config_show_notification_ringtone">true</bool>
 
     <!-- Whether screen_locking_sounds should be shown or not. -->
-    <bool name="config_show_screen_locking_sounds">true</bool>
+    <bool name="config_show_screen_locking_sounds">false</bool>
 
     <!-- Whether charging_sounds should be shown or not. -->
     <bool name="config_show_charging_sounds">true</bool>
