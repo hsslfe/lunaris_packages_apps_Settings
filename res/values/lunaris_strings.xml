@@ -16,6 +16,9 @@
 -->
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- About phone: display-only Android version, not the platform API level. -->
+    <string name="lunaris_android_version_display" translatable="false">17</string>
+
     <!-- Low Battery Dialogs -->
     <string name="low_battery_dialogs_title">Low battery dialogs</string>
     <string name="low_battery_dialogs_summary">Show low battery warning and shutdown dialogs</string>

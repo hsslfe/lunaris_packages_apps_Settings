@@ -18,7 +18,6 @@ package com.android.settings.deviceinfo.firmwareversion
 
 import android.content.Context
 import android.content.ContextWrapper
-import android.os.Build
 import android.os.SystemClock
 import android.os.UserManager
 import androidx.preference.Preference
@@ -49,7 +48,7 @@ class FirmwareVersionDetailPreferenceTest {
     @Test
     fun getSummary() {
         assertThat(firmwareVersionDetailPreference.getSummary(context))
-            .isEqualTo(Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY)
+            .isEqualTo("17")
     }
 
     @Test

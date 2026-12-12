@@ -18,7 +18,6 @@ package com.android.settings.deviceinfo.firmwareversion
 
 import android.app.settings.SettingsEnums
 import android.content.Context
-import android.os.Build
 import androidx.fragment.app.Fragment
 import com.android.settings.R
 import com.android.settings.Settings.FirmwareVersionActivity
@@ -46,7 +45,7 @@ open class FirmwareVersionScreen : PreferenceScreenMixin, PreferenceSummaryProvi
         get() = R.string.firmware_version
 
     override fun getSummary(context: Context): CharSequence? =
-        Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY
+        context.getString(R.string.lunaris_android_version_display)
 
     override val keywords: Int
         get() = R.string.keywords_android_version

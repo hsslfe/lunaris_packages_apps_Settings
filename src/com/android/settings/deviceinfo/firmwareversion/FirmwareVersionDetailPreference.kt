@@ -18,7 +18,6 @@ package com.android.settings.deviceinfo.firmwareversion
 
 import android.content.Context
 import android.content.Intent
-import android.os.Build
 import android.os.SystemClock
 import android.os.UserHandle
 import android.os.UserManager
@@ -59,7 +58,7 @@ class FirmwareVersionDetailPreference :
             .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
 
     override fun getSummary(context: Context): CharSequence? =
-        Build.VERSION.RELEASE_OR_PREVIEW_DISPLAY
+        context.getString(R.string.lunaris_android_version_display)
 
     override fun bind(preference: Preference, metadata: PreferenceMetadata) {
         super.bind(preference, metadata)
